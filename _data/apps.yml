@@ -2,6 +2,8 @@
 # To add an app: add an entry here, an icon in assets/icons/<slug>.png,
 # and a policy at privacy/<slug>.md (permalink /privacy/<slug>/).
 # Leave out `play` until the app is live; the page shows "Coming soon".
+# Patchwork Farm and Infinite Maze are not listed, but keep their files in
+# privacy/: their Google Play pages link to them.
 
 - slug: diceforge
   name: "Diceforge: Dice Merge Puzzle"
@@ -10,26 +12,17 @@
 - slug: frosty-slide
   name: Frosty Slide
   tagline: Cozy pixel-art penguin puzzle. One swipe, every penguin moves.
+  play: https://play.google.com/store/apps/details?id=com.nnwh.frostyslide
 
 - slug: slime-crew
   name: "Slime Crew: Roguelike Survivor"
   tagline: Offline slime survivor roguelike. 5 elements, 10 fusions. You move, they fight!
   play: https://play.google.com/store/apps/details?id=com.nnwh.slimecrew
 
-- slug: patchwork-farm
-  name: "Patchwork Farm: Farm Puzzle"
-  tagline: A cozy farming puzzle. Plant the field one plot at a time — no timers, no rush.
-  play: https://play.google.com/store/apps/details?id=com.nnwh.patchwork_farm
-
 - slug: patches
   name: Patches
   tagline: A calm, minimalist tiling puzzle for winding down. No pressure, no rush.
   play: https://play.google.com/store/apps/details?id=com.nnwh.patches
-
-- slug: infinite-maze
-  name: Infinite Maze
-  tagline: Escape the endless maze. Collect, power up, and outrun what hunts you.
-  play: https://play.google.com/store/apps/details?id=com.nnwh.infinite_maze
 
 - slug: sliding-block-puzzle
   name: Sliding Block Puzzle

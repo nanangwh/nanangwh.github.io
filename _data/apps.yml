@@ -3,6 +3,10 @@
 # and a policy at privacy/<slug>.md (permalink /privacy/<slug>/).
 # Leave out `play` until the app is live; the page shows "Coming soon".
 
+- slug: diceforge
+  name: "Diceforge: Dice Merge Puzzle"
+  tagline: A dice merging puzzle with stages, bosses and an endless mode.
+
 - slug: frosty-slide
   name: Frosty Slide
   tagline: Cozy pixel-art penguin puzzle. One swipe, every penguin moves.
